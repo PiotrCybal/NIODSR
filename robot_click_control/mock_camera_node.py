@@ -16,7 +16,7 @@ class MockCameraNode(Node):
     def timer_callback(self):
         w, h = 640, 480
         frame = np.full((h, w, 3), 255, dtype=np.uint8)
-	cv2.line(frame, (0, h // 2), (w, h // 2), (0, 0, 0), 3)
+	    cv2.line(frame, (0, h // 2), (w, h // 2), (0, 0, 0), 3)
 
         self.publisher_.publish(self.bridge.cv2_to_imgmsg(frame, encoding='bgr8'))
 
