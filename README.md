@@ -6,7 +6,7 @@ Prosty projekt ROS 2 do sterowania robotem UR5 kliknięciami myszką.
 ```bash
 mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws/src
-git clone https://github.com/Arek445/robot_click_control.git
+git clone https://github.com/PiotrCybal/NIODSR.git
 ```
 
 # 2. Zbudowanie paczki
